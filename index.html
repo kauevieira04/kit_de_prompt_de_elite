@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kit de Prompts de Elite para Corretores — Pare de perder comissão no WhatsApp</title>
+<meta name="description" content="5 comandos de IA validados para corretores de alto padrão. Copie, cole e responda como um consultor de elite no WhatsApp. R$ 147, pagamento único.">
+<!-- Favicon embutido (sem arquivo externo — evita 404 no GitHub Pages) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0d10'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='bold' fill='%23c9a55c' text-anchor='middle'%3EKP%3C/text%3E%3C/svg%3E">
+<!-- Compartilhamento no WhatsApp/redes (troque SEU-USUARIO e SEU-REPO pela sua URL real do Pages) -->
+<meta property="og:title" content="Kit de Prompts de Elite para Corretores">
+<meta property="og:description" content="5 comandos de IA validados. Copie, cole e responda como um consultor de elite no WhatsApp. R$ 147.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://SEU-USUARIO.github.io/SEU-REPO/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0d10;          /* preto profundo */
+    --bg-soft:#12151a;     /* cinza chumbo */
+    --panel:#171b21;
+    --line:rgba(255,255,255,.08);
+    --text:#f4f5f7;
+    --muted:#9aa3ae;
+    --faint:#6b7480;
+    --gold:#c9a55c;
+    --gold-strong:#d9b46a;
+    --gold-dim:rgba(201,165,92,.14);
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.6;
+  }
+  .wrap{ max-width:1060px; margin:0 auto; padding:0 20px; }
+  .narrow{ max-width:760px; margin:0 auto; }
+
+  .eyebrow{
+    display:inline-block;
+    font-size:11px; letter-spacing:.28em; text-transform:uppercase;
+    color:var(--gold); font-weight:600;
+    border:1px solid rgba(201,165,92,.35);
+    border-radius:100px; padding:7px 16px;
+  }
+  .gold{ color:var(--gold-strong); }
+  .hair{ height:1px; background:var(--line); border:0; }
+
+  /* ---------- BOTÕES ---------- */
+  .btn{
+    display:block; width:100%;
+    text-align:center; text-decoration:none;
+    background:linear-gradient(180deg,var(--gold-strong),var(--gold));
+    color:#141008;
+    font-weight:800; font-size:15px; letter-spacing:.04em; text-transform:uppercase;
+    padding:19px 22px; border-radius:12px;
+    box-shadow:0 10px 34px rgba(201,165,92,.28);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover{ transform:translateY(-2px); box-shadow:0 16px 44px rgba(201,165,92,.4); }
+  .btn-note{ margin-top:12px; text-align:center; font-size:12.5px; color:var(--faint); }
+  @media(min-width:640px){ .btn{ display:inline-block; width:auto; padding:19px 42px; } }
+
+  /* ---------- HERO ---------- */
+  .hero{ padding:72px 0 64px; text-align:center; position:relative; overflow:hidden; }
+  .hero::before{
+    content:""; position:absolute; inset:-40% -20% auto;
+    height:520px;
+    background:radial-gradient(ellipse at 50% 0%, rgba(201,165,92,.13), transparent 65%);
+    pointer-events:none;
+  }
+  .hero h1{
+    font-size:clamp(30px,6vw,52px);
+    line-height:1.12; font-weight:800; letter-spacing:-.03em;
+    margin:26px auto 20px; max-width:860px;
+  }
+  .hero p.sub{
+    font-size:clamp(15px,2.4vw,18px);
+    color:var(--muted); max-width:640px; margin:0 auto 34px; font-weight:300;
+  }
+
+  /* ---------- SEÇÕES ---------- */
+  section{ padding:72px 0; }
+  .section-soft{ background:var(--bg-soft); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  h2{
+    font-size:clamp(24px,4.4vw,36px);
+    line-height:1.18; font-weight:700; letter-spacing:-.02em;
+    margin-bottom:18px;
+  }
+  .lead{ color:var(--muted); font-size:clamp(15px,2.2vw,17px); font-weight:300; }
+  .lead strong{ color:var(--text); font-weight:600; }
+
+  /* ---------- DOR ---------- */
+  .pain p{ margin-bottom:16px; }
+  .pain .punch{
+    margin-top:26px; padding:22px 24px;
+    background:var(--gold-dim); border-left:3px solid var(--gold);
+    border-radius:8px; color:var(--text); font-size:16px;
+  }
+
+  /* ---------- PROMPTS ---------- */
+  .cards{ display:grid; gap:16px; margin-top:38px; }
+  @media(min-width:760px){ .cards{ grid-template-columns:1fr 1fr; } .cards .card:last-child{ grid-column:1/-1; } }
+  .card{
+    background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    padding:26px 26px 24px; text-align:left;
+    transition:border-color .2s ease, transform .2s ease;
+  }
+  .card:hover{ border-color:rgba(201,165,92,.45); transform:translateY(-3px); }
+  .card .num{
+    font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--gold);
+    letter-spacing:.18em; margin-bottom:12px;
+  }
+  .card h3{ font-size:18.5px; font-weight:700; letter-spacing:-.01em; margin-bottom:8px; }
+  .card p{ font-size:14px; color:var(--muted); font-weight:300; }
+  .card p strong{ color:var(--text); font-weight:600; }
+
+  .howline{
+    margin-top:34px; text-align:center; font-size:15px; color:var(--muted);
+  }
+  .howline b{ color:var(--gold-strong); font-weight:600; }
+
+  /* ---------- ANCORAGEM ---------- */
+  .anchor-box{
+    background:var(--panel); border:1px solid rgba(201,165,92,.3);
+    border-radius:16px; padding:34px 28px; margin-top:34px;
+  }
+  .anchor-box .math{
+    display:flex; flex-wrap:wrap; gap:18px 34px; justify-content:center;
+    text-align:center; margin:26px 0;
+  }
+  .anchor-box .math div{ min-width:130px; }
+  .anchor-box .math .big{ font-size:clamp(26px,5vw,38px); font-weight:800; letter-spacing:-.02em; }
+  .anchor-box .math .lbl{ font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:4px; }
+  .strike{ color:var(--faint); text-decoration:line-through; font-size:14px; }
+  .price-line{ font-size:clamp(20px,3.6vw,26px); font-weight:800; margin-top:6px; }
+  .price-line small{ display:block; font-size:13px; color:var(--muted); font-weight:400; margin-top:6px; }
+
+  /* ---------- GARANTIA / CTA FINAL ---------- */
+  .guarantee{
+    display:flex; gap:18px; align-items:flex-start;
+    background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    padding:26px; margin:34px 0 40px; text-align:left;
+  }
+  .guarantee .seal{
+    flex:0 0 auto; width:54px; height:54px; border-radius:50%;
+    border:1.5px solid var(--gold); color:var(--gold);
+    display:flex; align-items:center; justify-content:center;
+    font-weight:800; font-size:15px;
+  }
+  .guarantee h3{ font-size:17px; font-weight:700; margin-bottom:6px; }
+  .guarantee p{ font-size:14px; color:var(--muted); font-weight:300; }
+
+  footer{
+    border-top:1px solid var(--line);
+    padding:30px 20px; text-align:center;
+    font-size:12px; color:var(--faint);
+  }
+
+  .center{ text-align:center; }
+  .mt-lg{ margin-top:38px; }
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Para corretores de médio e alto padrão</span>
+    <h1>Pare de perder comissões de <span class="gold">R$ 100 mil</span> por improvisar no WhatsApp.</h1>
+    <p class="sub">
+      5 comandos de Inteligência Artificial validados. Copie, cole no ChatGPT ou Claude
+      e responda qualquer cliente em <strong style="color:var(--text);">20 segundos</strong> —
+      no tom de um consultor de elite, nunca de robô.
+    </p>
+    <!-- COLOQUE SEU LINK DE CHECKOUT DA KIWIFY AQUI -->
+    <a class="btn" href="#">Quero parar de perder comissão — R$ 147</a>
+    <p class="btn-note">Pagamento único · Acesso imediato · Garantia de 7 dias</p>
+  </div>
+</header>
+
+<!-- ================= DOR ================= -->
+<section class="section-soft">
+  <div class="wrap narrow pain">
+    <h2>Você sabe vender. O seu <span class="gold">texto</span> é que está te custando caro.</h2>
+    <p class="lead">
+      Pessoalmente, você conduz a visita e fecha. Você conhece cada imóvel de cor.
+      Mas no WhatsApp, algo trava.
+    </p>
+    <p class="lead">
+      Você digita. Apaga. Reescreve. Fica em dúvida se soou <strong>desesperado demais</strong>
+      ou frio demais. Vinte minutos depois, envia uma mensagem que qualquer corretor mediano
+      mandaria — e o cliente de alto padrão percebe.
+    </p>
+    <p class="lead">
+      Aí vem o pior: o <strong>vácuo</strong>. Visualizado, sem resposta. E o único follow-up
+      que você conhece é o "e aí, pensou na proposta?" — a frase que enterra negociações.
+      Enquanto isso, o "achei caro" continua te derrubando e o lead esfria porque você demorou.
+    </p>
+    <div class="punch">
+      Faça a conta fria: <strong>uma única venda perdida</strong> de um imóvel de R$ 1,5 milhão
+      são R$ 50 mil ou mais de comissão que escorreram <strong>pelo texto</strong>. Não pelo imóvel.
+      Não pelo mercado. Pela mensagem.
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOLUÇÃO ================= -->
+<section>
+  <div class="wrap center">
+    <span class="eyebrow">A solução</span>
+    <h2 class="mt-lg" style="margin-top:24px;">Os <span class="gold">5 Prompts Mestres</span> que instalam<br>comunicação de elite no seu WhatsApp.</h2>
+    <p class="lead" style="max-width:640px;margin:0 auto;">
+      Sem curso de 40 horas. Sem mensalidade. Sem precisar entender de IA.
+      Você preenche os dados do cliente e recebe a mensagem certa.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="num">PROMPT 01</div>
+        <h3>O Qualificador SPIN</h3>
+        <p>Cole a mensagem confusa do lead e receba as <strong>3 perguntas exatas</strong> que revelam orçamento, prazo e motivo real da compra — sem parecer interrogatório. Pare de gastar semanas com curioso.</p>
+      </div>
+      <div class="card">
+        <div class="num">PROMPT 02</div>
+        <h3>O Destruidor do "Tá Caro"</h3>
+        <p>A resposta pronta que tira o foco do preço e reancora em <strong>valor, exclusividade e escassez</strong> — sem dar desconto e sem confrontar. A objeção que mais mata vendas vira o início da negociação.</p>
+      </div>
+      <div class="card">
+        <div class="num">PROMPT 03</div>
+        <h3>O Descritivo Sensorial de Alto Padrão</h3>
+        <p>Suas anotações soltas viram um anúncio magnético focado em <strong>status e estilo de vida</strong> para Instagram e WhatsApp. O imóvel deixa de "estar à venda" e passa a ser desejado.</p>
+      </div>
+      <div class="card">
+        <div class="num">PROMPT 04</div>
+        <h3>O Descritivo Analítico para Investidores</h3>
+        <p>O mesmo imóvel, reescrito 100% racional: <strong>rentabilidade, liquidez, valorização e cap rate estimado</strong>. Você dobra o público comprador do mesmo produto.</p>
+      </div>
+      <div class="card">
+        <div class="num">PROMPT 05</div>
+        <h3>O Follow-up Zero Chato</h3>
+        <p>Reative o cliente que sumiu há 3 dias com <strong>curiosidade genuína</strong> — sem cobrança e sem a frase que todo corretor usa. Reabra conversas que você já tinha dado como perdidas.</p>
+      </div>
+    </div>
+
+    <p class="howline"><b>Copiou. Colou. Enviou.</b> É assim que funciona.</p>
+
+    <div class="mt-lg">
+      <!-- COLOQUE SEU LINK DE CHECKOUT DA KIWIFY AQUI -->
+      <a class="btn" href="#">Quero parar de perder comissão — R$ 147</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ANCORAGEM ================= -->
+<section class="section-soft">
+  <div class="wrap narrow center">
+    <span class="eyebrow">Vamos falar de números</span>
+    <h2 style="margin-top:24px;">R$ 147 é um investimento <span class="gold">invisível</span><br>perto de uma única comissão.</h2>
+    <p class="lead">Do jeito que você entende: matemática de corretor.</p>
+
+    <div class="anchor-box">
+      <div class="math">
+        <div>
+          <div class="big">R$ 1,5 mi</div>
+          <div class="lbl">Um imóvel vendido</div>
+        </div>
+        <div>
+          <div class="big gold">R$ 90 mil</div>
+          <div class="lbl">Sua comissão (até 6%)</div>
+        </div>
+        <div>
+          <div class="big">R$ 147</div>
+          <div class="lbl">O kit completo</div>
+        </div>
+      </div>
+      <p class="lead">
+        Se este kit salvar <strong>uma</strong> venda que você perderia por uma mensagem mal escrita,
+        ele terá se pagado <strong>mais de 300 vezes</strong>. A pergunta certa não é "R$ 147 é caro?".
+        É: <strong>quanto já te custou não ter isso?</strong>
+      </p>
+      <hr class="hair" style="margin:24px 0;">
+      <div>
+        <span class="strike">Consultoria de comunicação comercial: R$ 2.000+</span>
+        <div class="price-line">Kit de Prompts de Elite: <span class="gold">R$ 147</span>
+          <small>Pagamento único · Acesso imediato e vitalício</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GARANTIA + CTA FINAL ================= -->
+<section>
+  <div class="wrap narrow center">
+    <h2>O risco é todo <span class="gold">nosso</span>.</h2>
+
+    <div class="guarantee">
+      <div class="seal">7d</div>
+      <div>
+        <h3>Garantia incondicional de 7 dias</h3>
+        <p>
+          Baixe o kit e use os 5 prompts com clientes reais. Se você não sentir que a sua
+          comunicação subiu de nível, envie um único e-mail e devolvemos <strong style="color:var(--text);">100% do valor</strong>.
+          Sem perguntas, sem burocracia, sem constrangimento.
+        </p>
+      </div>
+    </div>
+
+    <p class="lead" style="margin-bottom:30px;">
+      Você tem duas opções: continuar reescrevendo cada mensagem no improviso, torcendo para o
+      cliente não sumir — ou instalar hoje o sistema de comunicação que os corretores mais bem
+      posicionados já usam. <strong>A próxima objeção de preço chega ainda esta semana.
+      Decida com o que você vai respondê-la.</strong>
+    </p>
+
+    <!-- COLOQUE SEU LINK DE CHECKOUT DA KIWIFY AQUI -->
+    <a class="btn" href="#">Quero parar de perder comissão — R$ 147</a>
+    <p class="btn-note">Acesso imediato após a confirmação · Pagamento único · Garantia de 7 dias</p>
+  </div>
+</section>
+
+<footer>
+  Kit de Prompts de Elite para Corretores · Todos os direitos reservados.<br>
+  Este produto não garante resultados financeiros. Resultados dependem da aplicação individual.
+</footer>
+
+</body>
+</html>
